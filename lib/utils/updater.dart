@@ -25,10 +25,10 @@ import 'package:anymex/l10n/l10n_extension.dart';
 
 class UpdateManager {
   static const String _stableRepoUrl =
-      'https://api.github.com/repos/RyanYuuki/AnymeX/releases/latest';
+      'https://api.github.com/repos/goADX/AnymeX/releases/latest';
 
   static const String _betaRepoUrl =
-      'https://api.github.com/repos/Shebyyy/AnymeX-Preview/releases/latest';
+      'https://api.github.com/repos/goADX/AnymeX-Preview/releases/latest';
 
   String getDownloadUrlByArch(List<dynamic> assets, String arch) {
     for (var asset in assets) {
@@ -47,9 +47,9 @@ class UpdateManager {
       '### What\'s New in v1.3.0\n'
           '- **Universal Video Casting**: Cast videos to Smart TVs, Chromecast, and PCs.\n',
       {
-        'android_arm64': 'https://github.com/RyanYuuki/AnymeX/releases',
-        'android_universal': 'https://github.com/RyanYuuki/AnymeX/releases',
-        'ios': 'https://github.com/RyanYuuki/AnymeX/releases',
+        'android_arm64': 'https://github.com/goADX/AnymeX/releases',
+        'android_universal': 'https://github.com/goADX/AnymeX/releases',
+        'ios': 'https://github.com/goADX/AnymeX/releases',
       },
     );
   }
@@ -275,7 +275,7 @@ class UpdateManager {
     try {
       if (isBeta) {
         const betaReleasesListUrl =
-            'https://api.github.com/repos/Shebyyy/AnymeX-Preview/releases';
+            'https://api.github.com/repos/goADX/AnymeX-Preview/releases';
         final response = await http.get(
           Uri.parse(betaReleasesListUrl),
           headers: {'Accept': 'application/vnd.github.v3+json'},
